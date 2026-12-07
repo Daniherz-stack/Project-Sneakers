@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+}
+
+/* Barra negra */
+.aviso {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* Menú */
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: #fff;
+}
+
+.logo {
+  font-weight: 900;
+  font-size: 22px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: #000;
+}
+
+.menu ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu ul a {
+  text-decoration: none;
+  color: #111;
+  font-weight: bold;
+}
+
+.menu ul a:hover {
+  text-decoration: underline;
+}
+
+.rojo {
+  color: #c4122f !important;
+}
+
+.iconos {
+  font-size: 22px;
+  letter-spacing: 12px;
+}
+
+/* Portada */
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 480px;
+  padding: 0 40px;
+  background-image: url("Baners/Banner.jpg");
+  background-size: cover;       /* llena todo el espacio */
+  background-position: center;  /* centra la imagen */
+}
+
+.hero-texto h1 {
+  font-size: 60px;
+  line-height: 2.05;
+  font-weight: 900;
+  margin: 0 0 30px;
+  color: #ffffff;
+}
+
+.boton {
+  display: inline-block;
+  background: #fffdfd;
+  color: #000000;
+  padding: 18px 60px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.boton:hover {
+  background: #c9c5c5;
+}
+
+.hero img {
+  max-width: 100%;
+  max-height: 800px;
+  object-fit: contain;
+}
+
+/* Productos */
+.productos {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.productos h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.tarjeta {
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  background: #ddd;
+}
+
+.precio {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 25px;
+}
+
+/* Celular */
+@media (max-width: 768px) {
+  .menu {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .menu ul {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .hero {
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+  }
+  .hero-texto h1 {
+    font-size: 38px;
+  }
+  .hero img {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+}
